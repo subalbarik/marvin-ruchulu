@@ -1,0 +1,26 @@
+.logo-hover {
+  width: 200px;
+  transition: 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+.logo-hover:hover {
+  transform: scale(1.15);
+}
+
+/* Login hover → yellow */
+.login-hover:hover {
+  background-color: rgb(180, 180, 126) !important;
+  color: black !important;
+  border-color: yellow !important;
+}
+
+/* Cart hover → red */
+.cart-hover {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cart-hover:hover {
+  color: red !important;
+}

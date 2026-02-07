@@ -1,0 +1,25 @@
+.social-icons {
+  display: flex;
+  gap: 10px;
+}
+
+.icon {
+  color: white;
+  padding: 8px;
+  border-radius: 50%;
+  font-size: 32px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Brand Backgrounds */
+.fb { background: #1877F2; }
+.tw { background: #1DA1F2; }
+.ig { background: #E4405F; }
+.yt { background: #FF0000; }
+.wa { background: #25D366; }
+
+.icon:hover {
+  transform: scale(1.1);
+  opacity: 0.9;
+}

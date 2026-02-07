@@ -1,0 +1,40 @@
+.cat-img {
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.cat-img:hover {
+  transform: scale(1.02);
+}
+.category-section {
+  /* light vegetable carpet */
+  background-image: url('https://www.transparenttextures.com/patterns/grocery.png'); /* sample light veg pattern */
+
+  background-size: 400px;
+  background-repeat: repeat;
+
+
+  position: relative;
+  padding: 30px 0;
+}
+
+.category-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(248, 247, 247, 0.85);
+  z-index: 0;
+}
+
+.category-section .container {
+  position: relative;
+  z-index: 1;
+}
+
+.category-section .card {
+  background: transparent !important;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(178, 20, 20, 0.08);
+}

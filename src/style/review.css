@@ -1,0 +1,23 @@
+.testimonial-section {
+  background-color: #e9eaeb;
+}
+
+.testimonial-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+.google-btn {
+  border: 1px solid #00ff3c !important;
+  background: #fff;
+  color: #000;
+  padding: 10px 20px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.google-btn:hover {
+  background-color: #c1eccb !important;
+  color: #fff;
+}

@@ -1,0 +1,105 @@
+.product-card {
+  border: 1px solid #eee;
+  border-radius: 10px;
+}
+
+.product-img {
+  height: 180px;
+  object-fit: cover;
+}
+
+.weight-btn {
+  border: 1px solid #ccc;
+  background: white;
+  padding: 4px 10px;
+  border-radius: 5px;
+}
+
+.weight-btn.active {
+  background: red;
+  color: white;
+}
+/* arrows */
+.arrow-btn {
+  border: none;
+  background: none;
+  font-size: 22px;
+  cursor: pointer;
+  color: gray;          /* ← your requirement */
+}
+
+.arrow-btn:disabled {
+  opacity: 0.3;
+}
+
+/* dots */
+.dot {
+  width: 10px;
+  height: 10px;
+  background: #ccc;
+  border-radius: 50%;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.active-dot {
+  background: red;
+  transform: scale(1.2);
+}
+.arrow-btn:hover {
+  color: rgb(243, 239, 239);
+}
+.product-img {
+  transition: transform 0.3s ease;
+  border-radius: 10px;
+}
+
+/* SHAKE EFFECT */
+.product-img:hover {
+  animation: shake 0.4s ease-in-out;
+}
+
+@keyframes shake {
+  0% { transform: translateX(0px); }
+  25% { transform: translateX(-3px); }
+  50% { transform: translateX(3px); }
+  75% { transform: translateX(-2px); }
+  100% { transform: translateX(0px); }
+}
+.btn-yellow {
+  background-color: #ffc107 !important;
+  color: black !important;
+  border: 1px solid #ffc107 !important;
+  transition: 0.3s ease;
+}
+
+.btn-yellow:hover {
+  background-color: #dc3545 !important;
+  border-color: #dc3545 !important;
+  color: white !important;
+}
+
+/* REMOVE ALL CARD STYLES */
+.img-only-card {
+  background: none !important;
+  border: none !important;
+  padding: 0 !important;
+  box-shadow: none !important;
+  height: 100% !important;
+}
+
+/* FULL COVER IMAGE */
+.img-only {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  display: block !important;
+  border-radius: 10px;
+}
+
+.homemade{
+   background: linear-gradient(to bottom, #effae9, #ffffff);
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
